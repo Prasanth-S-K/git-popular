@@ -1,0 +1,39 @@
+.repo-item {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 260px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.repo-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 40px;
+  margin-bottom: 10px;
+}
+
+.repo-name {
+  font-size: 18px;
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.repo-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1e293b;
+}
+
+.stat img {
+  width: 20px;
+  height: 20px;
+}
